@@ -10,7 +10,6 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.view.Gravity
-
 class MainActivity : Activity() {
 
     private lateinit var statusText: TextView
